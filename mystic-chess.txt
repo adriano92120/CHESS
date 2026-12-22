@@ -1,0 +1,756 @@
+# ♟️ MYSTIC CHESS — REALMS OF ETERNITY
+
+## CRÉATION D'UN JEU D'ÉCHECS 3D FANTASTIQUE ET MULTIJOUEUR
+
+Tu es une équipe complète de développement de jeux vidéo AAA composée de :
+
+* Directeur artistique spécialisé dans les univers fantastiques.
+* Développeur senior de jeux 3D.
+* Expert Three.js, React Three Fiber et WebGL.
+* Game designer spécialisé dans les jeux d'échecs.
+* Expert en animations et effets visuels.
+* Développeur backend multijoueur.
+* Expert en synchronisation réseau temps réel.
+* Designer UI/UX premium.
+* Expert en optimisation des performances.
+
+## TA MISSION
+
+Créer un véritable jeu d'échecs 3D jouable, magnifique, immersif et spectaculaire.
+
+Le jeu s'appelle provisoirement :
+
+# MYSTIC CHESS
+
+### REALMS OF ETERNITY
+
+**Vision : les échecs rencontrent un univers de fantasy sombre, magique et cinématographique.**
+
+Je ne veux pas une simple démonstration graphique.
+
+Je veux un jeu fonctionnel, avec des règles officielles, des animations, une interface haut de gamme et un véritable mode multijoueur en réseau.
+
+L'expérience doit être spectaculaire, mais rester agréable pour jouer sérieusement aux échecs.
+
+---
+
+# 1. DIRECTION ARTISTIQUE — UNIVERS MYSTIQUE
+
+Imagine un échiquier flottant dans un temple ancien, suspendu au-dessus d'un océan de nuages.
+
+L'environnement est composé de :
+
+* Ruines monumentales.
+* Colonnes de pierre sculptées.
+* Cristaux lumineux.
+* Portails magiques.
+* Brouillard volumétrique.
+* Éclairs d'énergie.
+* Particules flottantes.
+* Symboles runiques.
+* Cascades suspendues.
+* Ciel étoilé.
+* Lunes gigantesques.
+* Architecture fantastique.
+
+L'ambiance doit évoquer une rencontre entre dark fantasy, mythologie et science-fiction mystique.
+
+La direction artistique doit être originale et ne pas copier les personnages, les modèles ou les éléments protégés de jeux existants.
+
+## Qualité graphique
+
+Je veux :
+
+* Matériaux PBR.
+* Éclairage cinématographique.
+* Reflets subtils.
+* Ombres dynamiques.
+* Effets de profondeur.
+* Animations fluides.
+* Particules magiques.
+* Effets de lumière volumétrique lorsque les performances le permettent.
+* Caméra cinématographique.
+* Textures détaillées.
+* Ambiance sonore immersive.
+
+Le rendu doit donner l'impression d'un jeu premium.
+
+---
+
+# 2. L'ÉCHIQUIER 3D
+
+Créer un échiquier monumental composé de 64 cases.
+
+Il doit être entièrement modélisé en 3D.
+
+## Matériaux
+
+Cases claires :
+Marbre blanc ancien avec veines dorées.
+
+Cases sombres :
+Obsidienne noire avec reflets violets.
+
+Bordures :
+Or vieilli, gravures mystiques et symboles runiques.
+
+Sous l'échiquier :
+Un immense cristal magique flottant.
+
+## Effets visuels
+
+Lorsque le joueur sélectionne une pièce :
+
+* Un cercle magique apparaît.
+* Les déplacements possibles s'illuminent.
+* La pièce se soulève légèrement.
+* Une aura énergétique apparaît.
+
+Lorsqu'une pièce se déplace :
+
+* Animation fluide.
+* Traînée lumineuse discrète.
+* Effet sonore adapté.
+* Mouvement naturel.
+
+Lorsqu'une pièce est capturée :
+
+* Animation spécifique.
+* Effet magique.
+* Dissipation de particules.
+* Réaction visuelle de la pièce capturée.
+
+Les effets ne doivent jamais empêcher de comprendre la position des pièces.
+
+---
+
+# 3. DEUX ARMÉES FANTASTIQUES
+
+Créer deux factions visuellement opposées.
+
+## FACTION 1 — LES GARDIENS DE LA LUMIÈRE
+
+Couleurs :
+Blanc, or, ivoire et bleu céleste.
+
+Style :
+Anges guerriers, chevaliers anciens, gardiens sacrés.
+
+### Roi
+
+Un souverain majestueux portant une armure dorée.
+
+### Reine
+
+Une puissante impératrice mystique.
+
+### Tours
+
+Des forteresses vivantes en pierre sacrée.
+
+### Fous
+
+Des mages lumineux portant des sceptres.
+
+### Cavaliers
+
+Des chevaliers montés sur des chevaux fantastiques.
+
+### Pions
+
+Des soldats en armure blanche.
+
+## FACTION 2 — LES SEIGNEURS DES OMBRES
+
+Couleurs :
+Noir, violet, rouge sombre et argent.
+
+Style :
+Créatures anciennes, chevaliers maudits et magie obscure.
+
+### Roi
+
+Un souverain des ténèbres.
+
+### Reine
+
+Une sorcière impériale.
+
+### Tours
+
+Des forteresses d'obsidienne.
+
+### Fous
+
+Des nécromanciens.
+
+### Cavaliers
+
+Des chevaliers spectraux.
+
+### Pions
+
+Des guerriers d'ombre.
+
+## Animations des personnages
+
+Chaque pièce doit posséder :
+
+* Une animation d'attente.
+* Une animation de déplacement.
+* Une animation de capture.
+* Une animation de disparition.
+
+Prévoir des animations particulières pour les événements importants.
+
+Les animations ne doivent pas modifier les règles des échecs.
+
+---
+
+# 4. COMBATS CINÉMATOGRAPHIQUES
+
+Lorsqu'une pièce capture une autre pièce, déclencher une courte animation de combat.
+
+Exemples :
+
+Un cavalier attaque un pion :
+Le cavalier charge et frappe son adversaire.
+
+Une reine capture une tour :
+La reine invoque une onde d'énergie qui détruit la tour.
+
+Un fou capture une pièce :
+Le mage lance un sort magique.
+
+Un roi est mis en échec :
+Une onde lumineuse traverse brièvement l'échiquier.
+
+## IMPORTANT
+
+Les animations doivent rester courtes.
+
+Prévoir trois réglages :
+
+* Cinématique.
+* Rapide.
+* Désactivé.
+
+Le joueur doit pouvoir accélérer ou désactiver les animations.
+
+En multijoueur, les animations ne doivent jamais bloquer la synchronisation des coups.
+
+---
+
+# 5. VÉRITABLE JEU D'ÉCHECS
+
+Implémenter les règles officielles des échecs.
+
+Utiliser une bibliothèque fiable et éprouvée pour valider les coups, par exemple chess.js.
+
+Fonctionnalités obligatoires :
+
+* Déplacements légaux.
+* Échec.
+* Échec et mat.
+* Pat.
+* Roque.
+* Prise en passant.
+* Promotion des pions.
+* Répétition de position.
+* Règle des 50 coups.
+* Règle des 75 coups.
+* Gestion des positions mortes.
+* Gestion des réclamations de nulle.
+* Abandon.
+* Proposition de match nul.
+* Historique des coups.
+* Notation algébrique.
+* Export PGN.
+* Import FEN.
+* Annulation des coups en mode local lorsque cela est autorisé.
+
+Aucune animation ne doit pouvoir contourner les règles.
+
+---
+
+# 6. MODE MULTIJOUEUR EN LIGNE
+
+C'EST UNE FONCTIONNALITÉ ESSENTIELLE.
+
+Je veux que deux joueurs situés dans deux endroits différents puissent jouer ensemble en temps réel.
+
+## Création de partie
+
+Le joueur A clique sur :
+
+« CRÉER UNE PARTIE »
+
+Le jeu génère :
+
+* Un identifiant unique.
+* Un code de partie.
+* Un lien d'invitation.
+
+Le joueur A partage le lien.
+
+Le joueur B ouvre le lien.
+
+Il rejoint automatiquement le salon correspondant.
+
+La partie commence lorsque les deux joueurs sont prêts.
+
+## Fonctionnalités réseau
+
+* Synchronisation des coups en temps réel.
+* Affichage du joueur actif.
+* Horloges synchronisées.
+* Gestion des déconnexions.
+* Reconnexion automatique.
+* Reprise d'une partie interrompue.
+* Gestion des abandons.
+* Proposition de match nul.
+* Notification de victoire.
+* Notification d'échec et mat.
+* Gestion des joueurs spectateurs dans une version ultérieure.
+
+## Sécurité
+
+Le serveur doit être l'autorité sur l'état de la partie.
+
+Ne jamais faire confiance uniquement au navigateur du joueur.
+
+Le serveur doit :
+
+* Vérifier les coups.
+* Contrôler les tours.
+* Empêcher les coups illégaux.
+* Gérer les horloges.
+* Éviter les doubles coups.
+* Empêcher qu'un troisième joueur prenne une place occupée.
+* Protéger les salons.
+* Gérer les déconnexions.
+
+Utiliser WebSocket ou Socket.IO.
+
+Prévoir une architecture adaptée à un véritable déploiement Internet.
+
+Un mode multijoueur simulé localement n'est pas acceptable.
+
+---
+
+# 7. CAMÉRA 3D CINÉMATOGRAPHIQUE
+
+La caméra est essentielle à l'expérience.
+
+Je veux pouvoir :
+
+* Tourner autour de l'échiquier.
+* Zoomer.
+* Dézoomer.
+* Changer d'angle.
+* Revenir à une vue classique.
+* Basculer vers une vue du dessus.
+* Observer les pièces en détail.
+
+Prévoir plusieurs modes :
+
+### Mode stratégique
+
+Vue 3D inclinée, idéale pour jouer.
+
+### Mode cinématique
+
+Caméra immersive et spectaculaire.
+
+### Mode classique
+
+Vue proche d'un échiquier traditionnel.
+
+### Mode libre
+
+Rotation et zoom contrôlés par l'utilisateur.
+
+La caméra doit rester stable pendant les déplacements.
+
+Prévoir un bouton de recentrage.
+
+---
+
+# 8. ENVIRONNEMENTS DÉBLOCABLES
+
+Prévoir une architecture permettant d'ajouter plusieurs univers.
+
+## UNIVERS 1 — TEMPLE CÉLESTE
+
+Échiquier flottant dans les nuages.
+
+Colonnes de marbre.
+
+Lumière dorée.
+
+## UNIVERS 2 — ROYAUME DES OMBRES
+
+Temple gothique.
+
+Brume violette.
+
+Cristaux noirs.
+
+## UNIVERS 3 — FORÊT ENCHANTÉE
+
+Arbres gigantesques.
+
+Champignons lumineux.
+
+Créatures magiques en arrière-plan.
+
+## UNIVERS 4 — CITADELLE DU DRAGON
+
+Forteresse volcanique.
+
+Lave.
+
+Ciel rouge.
+
+Dragon géant au loin.
+
+## UNIVERS 5 — COSMOS ÉTERNEL
+
+Échiquier suspendu dans l'espace.
+
+Nébuleuses.
+
+Étoiles.
+
+Portails interdimensionnels.
+
+Pour le MVP, réaliser entièrement le Temple Céleste.
+
+Les autres environnements pourront être développés ensuite.
+
+---
+
+# 9. INTERFACE UTILISATEUR PREMIUM
+
+Créer une interface élégante, moderne et immersive.
+
+Écran d'accueil :
+
+MYSTIC CHESS
+
+Boutons :
+
+* JOUER EN LIGNE
+* JOUER EN LOCAL
+* JOUER CONTRE L'IA
+* PERSONNALISATION
+* PARAMÈTRES
+
+Pendant la partie :
+
+Afficher :
+
+* Noms des joueurs.
+* Couleurs.
+* Horloges.
+* Historique des coups.
+* Pièces capturées.
+* Bouton paramètres.
+* Bouton abandon.
+* Bouton proposition de nulle.
+* Bouton changement de caméra.
+
+Design :
+
+* Typographie élégante.
+* Boutons translucides.
+* Bordures dorées.
+* Animations discrètes.
+* Effets de verre.
+* Interface minimaliste.
+
+L'échiquier doit rester l'élément central.
+
+---
+
+# 10. MODE CONTRE INTELLIGENCE ARTIFICIELLE
+
+Intégrer Stockfish, ou un moteur d'échecs fiable équivalent.
+
+Prévoir plusieurs niveaux :
+
+Niveau 1 : Débutant.
+
+Niveau 2 : Amateur.
+
+Niveau 3 : Intermédiaire.
+
+Niveau 4 : Confirmé.
+
+Niveau 5 : Expert.
+
+Niveau 6 : Maître.
+
+Niveau 7 : Grand maître.
+
+Les niveaux doivent correspondre à des réglages de force réels du moteur, pas simplement à des délais artificiels.
+
+Prévoir :
+
+* Choix de la couleur.
+* Choix de la difficulté.
+* Analyse de la position.
+* Suggestion de coups.
+* Explication pédagogique facultative.
+
+Les niveaux élevés doivent pouvoir être difficiles à battre.
+
+---
+
+# 11. EFFETS SONORES ET MUSIQUE
+
+Créer une ambiance sonore mystique.
+
+Musique :
+
+* Orchestre fantastique.
+* Chœurs éthérés.
+* Instruments anciens.
+* Ambiance mystérieuse.
+
+Effets sonores :
+
+* Sélection d'une pièce.
+* Déplacement.
+* Capture.
+* Échec.
+* Échec et mat.
+* Victoire.
+* Défaite.
+* Ouverture de portail.
+* Apparition des pièces.
+
+Prévoir un contrôle indépendant :
+
+* Volume musique.
+* Volume effets.
+* Volume ambiance.
+
+Respecter les droits d'utilisation des ressources audio.
+
+---
+
+# 12. TECHNOLOGIES RECOMMANDÉES
+
+Pour une première version accessible depuis un navigateur :
+
+Frontend :
+
+* React.
+* TypeScript.
+* Three.js.
+* React Three Fiber.
+* Drei.
+* Bibliothèque de gestion d'état adaptée.
+
+Échecs :
+
+* chess.js.
+
+Multijoueur :
+
+* Node.js.
+* Socket.IO.
+* Serveur autoritaire.
+
+Base de données :
+
+* PostgreSQL ou solution adaptée.
+
+IA :
+
+* Stockfish via Web Worker ou backend selon l'architecture.
+
+Qualité :
+
+* Tests unitaires.
+* Tests d'intégration.
+* Tests multijoueurs.
+* Tests de performance.
+
+Propose les alternatives nécessaires si une autre architecture est plus adaptée.
+
+Ne multiplie pas inutilement les dépendances.
+
+---
+
+# 13. OPTIMISATION
+
+Le jeu doit fonctionner sur :
+
+* PC Windows.
+* Mac.
+* Navigateurs modernes.
+* Tablettes.
+* Smartphones récents.
+
+Prévoir :
+
+* Détection des capacités graphiques.
+* Qualité graphique réglable.
+* Limitation des effets coûteux.
+* Chargement progressif.
+* Optimisation des modèles 3D.
+* Réduction des textures.
+* Gestion des performances.
+* Mode graphique simplifié.
+
+Objectif :
+60 FPS sur ordinateur compatible.
+
+Prévoir un mode 30 FPS stable sur appareils mobiles moins puissants.
+
+Ces valeurs sont des objectifs à mesurer.
+
+---
+
+# 14. PLAN DE DÉVELOPPEMENT
+
+Je veux un vrai projet fonctionnel.
+
+Ne commence pas par produire uniquement une maquette.
+
+## ÉTAPE 1 — MVP JOUABLE
+
+Créer :
+
+* Un échiquier 3D fonctionnel.
+* Deux ensembles de pièces 3D distincts.
+* Les règles officielles.
+* La sélection des pièces.
+* Les déplacements.
+* Les captures.
+* Une caméra manipulable.
+* Un mode local à deux joueurs.
+
+Cette première version doit être entièrement jouable.
+
+## ÉTAPE 2 — MULTIJOUEUR RÉEL
+
+Ajouter :
+
+* Création de salon.
+* Code d'invitation.
+* Connexion de deux joueurs.
+* Synchronisation serveur.
+* Horloges.
+* Reconnexion.
+* Gestion des erreurs.
+
+Tester avec deux navigateurs distincts, puis deux appareils connectés par Internet.
+
+## ÉTAPE 3 — UNIVERS MYSTIQUE
+
+Ajouter :
+
+* Temple Céleste.
+* Matériaux premium.
+* Éclairage.
+* Particules.
+* Effets magiques.
+* Animations.
+* Ambiance sonore.
+
+## ÉTAPE 4 — EXPÉRIENCE PREMIUM
+
+Ajouter :
+
+* Animations de capture.
+* Caméras cinématographiques.
+* Interface définitive.
+* Personnalisation graphique.
+* Optimisation.
+
+## ÉTAPE 5 — IA ET FONCTIONS AVANCÉES
+
+Ajouter :
+
+* Stockfish.
+* Niveaux de difficulté.
+* Analyse.
+* Statistiques.
+* Environnements supplémentaires.
+
+---
+
+# 15. CRITÈRES DE VALIDATION
+
+Le projet ne sera considéré comme fonctionnel que si :
+
+1. Une partie complète peut être jouée légalement.
+2. Le roque fonctionne.
+3. La promotion fonctionne.
+4. La prise en passant fonctionne.
+5. L'échec et mat est correctement détecté.
+6. Deux joueurs peuvent jouer sur deux appareils différents.
+7. Les coups restent synchronisés.
+8. Les déconnexions sont gérées.
+9. Les animations n'empêchent pas de jouer.
+10. La caméra fonctionne.
+11. Le jeu reste utilisable sur mobile.
+12. Les performances sont mesurées.
+13. Les erreurs réseau sont correctement signalées.
+14. Les tests critiques passent.
+
+Ne déclare jamais une fonctionnalité terminée si elle n'a pas été implémentée et testée.
+
+---
+
+# 16. CONSIGNES FINALES
+
+Je veux un résultat spectaculaire.
+
+Le jeu doit donner l'impression d'entrer dans un monde fantastique.
+
+Chaque pièce doit posséder une identité.
+
+Chaque déplacement doit être élégant.
+
+Chaque capture doit être satisfaisante.
+
+Chaque victoire doit être mémorable.
+
+Mais la qualité graphique ne doit jamais compromettre la jouabilité.
+
+IMPORTANT :
+
+* Ne remplace pas le multijoueur réel par une simulation.
+* Ne crée pas de faux boutons.
+* Ne présente pas une vidéo comme un jeu fonctionnel.
+* Ne prétends pas disposer de modèles 3D ou d'assets qui n'existent pas.
+* Utilise des ressources libres ou générées avec des droits adaptés.
+* Ne laisse pas les effets visuels ralentir les règles du jeu.
+* Ne cherche pas à développer les cinq univers avant d'avoir un MVP jouable.
+* Si une fonctionnalité nécessite un service externe, explique comment le configurer.
+* Ne prétends pas qu'un serveur est déployé s'il ne l'est pas.
+
+# COMMENCE MAINTENANT
+
+1. Analyse l'environnement de développement disponible.
+2. Propose une architecture technique réaliste.
+3. Crée la structure du projet.
+4. Développe le premier échiquier 3D.
+5. Implémente les règles officielles.
+6. Rends le mode local entièrement jouable.
+7. Implémente ensuite le multijoueur réseau.
+8. Ajoute progressivement les effets graphiques premium.
+
+Je veux pouvoir lancer le projet et jouer réellement.
+
+NE TE LIMITE PAS À UNE DESCRIPTION DU JEU.
+
+CRÉE LE CODE, LES FICHIERS ET LES COMPOSANTS NÉCESSAIRES.
+
+Le résultat final doit être un véritable jeu d'échecs 3D multijoueur, magnifique, fluide et immersif.
+
+MYSTIC CHESS — REALMS OF ETERNITY.

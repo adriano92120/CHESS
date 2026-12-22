@@ -1,0 +1,13 @@
+# Configuration lue par Render (https://render.com) pour héberger le serveur de jeu.
+# Offre gratuite : le serveur s'endort sans joueur et met environ une minute à se réveiller.
+services:
+  - type: web
+    name: mystic-chess
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production

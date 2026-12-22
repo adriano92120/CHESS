@@ -1,0 +1,1 @@
+<resources><style name="Theme.MysticChess" parent="android:Theme.Material.NoActionBar"><item name="android:fontFamily">sans</item><item name="android:windowBackground">#080914</item><item name="android:statusBarColor">#080914</item><item name="android:navigationBarColor">#080914</item></style></resources>
